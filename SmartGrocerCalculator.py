@@ -10,9 +10,9 @@ PRICE_OIL = 120   # per litre
 
 # User inputs
 st.header("Enter Quantities")
-qty_rice = st.number_input("Rice (kg)", min_value=0, step=1)
-qty_sugar = st.number_input("Sugar (kg)", min_value=0, step=1)
-qty_oil = st.number_input("Oil (litre)", min_value=0, step=1)
+qty_rice = st.number_input("Rice (kg)", min_value=0.0, step=0.1)
+qty_sugar = st.number_input("Sugar (kg)", min_value=0.0, step=0.1)
+qty_oil = st.number_input("Oil (litre)", min_value=0.0, step=0.1)
 
 # Calculate total
 total_before_discount = (qty_rice * PRICE_RICE) + (qty_sugar * PRICE_SUGAR) + (qty_oil * PRICE_OIL)
